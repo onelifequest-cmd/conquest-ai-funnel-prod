@@ -281,7 +281,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <section class="light" id="faq">
   <h2>Questions, answered</h2>
   <div class="cards" style="grid-template-columns:1fr">
-    <div class="card"><h3>When does the $450 / month start?</h3><p>Thirty days after you sign up and pay the $2,500 setup. It renews monthly. Phone and texting usage are billed by those providers to your own card.</p></div>
+    <div class="card"><h3>When does the $450 / month start?</h3><p>Thirty days after you sign up and pay the $1,500 setup. It renews monthly. Phone and texting usage are billed by those providers to your own card.</p></div>
     <div class="card"><h3>Does anything go out without my OK?</h3><p>No. Texts, emails, posts, reminders and money moves wait for your Confirm. New automations are tested first and switched on only after you sign off.</p></div>
     <div class="card"><h3>Whose accounts does this run on?</h3><p>Yours. We build on your CRM, your number and your social pages. You own the leads and the data.</p></div>
     <div class="card"><h3>What about the Muse site?</h3><p>That design is the starting point for your public pages. This plan layers Conquest AI — Grace, follow-up, posts, Mission Control, lead finding — on top of how Montan Furniture already sells.</p></div>
@@ -292,7 +292,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="kicker">Investment</div>
   <h2>Clear, simple pricing.</h2>
   <div class="prices">
-    <div class="price"><div class="lbl">One-time setup</div><div class="amt">$2,500</div><div class="when">Due at sign-up</div><p>Due today. Covers the full Montan Furniture build in this plan.</p></div>
+    <div class="price"><div class="lbl">One-time setup</div><div class="amt">$1,500</div><div class="when">Due at sign-up</div><p>Due today. Covers the full Montan Furniture build in this plan.</p></div>
     <div class="price"><div class="lbl">Monthly</div><div class="amt">$450<small>/mo</small></div><div class="when">Starts 30 days after sign-up</div><p>Starts 30 days after sign-up. Keeps Grace, your agent, posts, follow-up and Mission Control running and supported.</p></div>
   </div>
 
@@ -302,8 +302,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </ul>
   <div class="cta signup">
     <p class="lead" style="margin-bottom:6px;width:100%">Whenever you're ready, we'd be glad to get started together.</p>
-    <a class="btn" data-pay href="https://link.fastpaydirect.com/payment-link/6b0ddb2621a48a3872d2aa97" target="_blank" rel="noopener noreferrer" title="Pay $2,500 & get started">Pay $2,500 & get started</a>
-    <span class="fine">$2,500 setup at sign-up. Your monthly begins 30 days after sign-up.</span>
+    <a class="btn" data-pay href="https://link.fastpaydirect.com/payment-link/6b118a3121a48a3872d2bb5c" target="_blank" rel="noopener noreferrer" title="Pay $1,500 & get started">Pay $1,500 & get started</a>
+    <span class="fine">$1,500 setup at sign-up. Your monthly begins 30 days after sign-up.</span>
   </div>
   <div class="sig"><div class="name">Patrick Sotello</div><div class="muted">MERKABA Global · Conquest AI · (407) 759-3075</div></div>
 </div></section>
@@ -312,7 +312,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <script>
   // Single place to change the enrollment / payment link.
-  const PAY_LINK = "https://link.fastpaydirect.com/payment-link/6b0ddb2621a48a3872d2aa97";
+  const PAY_LINK = "https://link.fastpaydirect.com/payment-link/6b118a3121a48a3872d2bb5c";
   document.querySelectorAll("a[data-pay]").forEach(function (a) {
     if (PAY_LINK && PAY_LINK !== "#") {
       a.href = PAY_LINK;
@@ -324,7 +324,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       a.style.opacity = "";
       a.style.cursor = "";
       if (!a.textContent.trim() || a.textContent.indexOf("coming soon") !== -1) {
-        a.textContent = "Pay $2,500 & get started";
+        a.textContent = "Pay $1,500 & get started";
       }
     } else {
       a.href = "#";
