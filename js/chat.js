@@ -74,7 +74,7 @@ export function createChat({ root, pricing, reduced = false, onOpenChange = () =
     ], o => o.v === '__person' ? handoff() : pickNeed(o.v)));
   }
   const NEED = {
-    calls: `That's the most common one. Grace, our AI receptionist, answers every call 24/7 in your business name, handles common questions and books the consultation.`,
+    calls: `That's the most common one. Galaxy, our AI receptionist, answers every call 24/7 in your business name, handles common questions and books the consultation.`,
     follow: `Your AI team runs follow-up in your CRM and replies to texts in your voice, including links and pictures. Nothing goes out until you approve it.`,
     invoices: `Your agent drafts overdue-invoice reminders and can make outbound AI collection calls to your approved list. Nothing sends until you tap Confirm.`,
     book: `Happy to set that up. It's a 30-minute phone call with the team.`,
@@ -193,7 +193,7 @@ export function createChat({ root, pricing, reduced = false, onOpenChange = () =
     if (v === '__person') return handoff();
     if (v === 'price') { say(`Plans start at ${money(pricing.setup)} setup plus ${money(pricing.monthly)} a month. We go over exactly what we'd build for you on the call.`); return S.slot ? anythingElse() : offerBook(); }
     if (v === 'live') {
-      say(`Live today: Grace the AI receptionist, AI text replies with links and pictures, outbound AI collection calls, follow-up and email replies, post drafts, onboarding, your Discord channel and Mission Control. In test: the daily growth plan and Grace handing callers to your team. Coming: missed-call text-back, reminders and no-show rescue, auto-posting, and research.`);
+      say(`Live today: Galaxy the AI receptionist, AI text replies with links and pictures, outbound AI collection calls, follow-up and email replies, post drafts, onboarding, your Discord channel and Mission Control. In test: the daily growth plan and Galaxy handing callers to your team. Coming: missed-call text-back, reminders and no-show rescue, auto-posting, and research.`);
       return S.slot ? anythingElse() : offerBook();
     }
   }
